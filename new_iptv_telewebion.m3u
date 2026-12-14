@@ -1,0 +1,391 @@
+#EXTM3U
+#EXTM3U
+# یک
+#EXTINF:-1 group-title="سراسری"  tvg-logo="https://static.telewebion.ir/channelsLogo/6557542f-fa8d-407f-9947-b9c3b055192e/default",یک
+https://live-azd1112.telewebion.ir/ek/tv1/live/playlist.m3u8?isp=NA&city=NA
+
+# دو
+#EXTINF:-1 group-title="سراسری"  tvg-logo="https://static.telewebion.ir/channelsLogo/MzYyMzM1NmVhYjc5MmZlY2ZmNzJlMGY3ZmJjZjc5Y2UwNDkyODQxNDU4YzU5MjE0MzFlYjg4NWM4NDZiNzA5NA/default",دو
+https://live-azd1101.telewebion.ir/ek/tv2/live/playlist.m3u8?isp=NA&city=NA
+
+# سه
+#EXTINF:-1 group-title="سراسری"  tvg-logo="https://static.telewebion.ir/channelsLogo/MWUxYmE4YjJhZTc4OWZiOTVkMzczODdkN2NjY2I4YjNiZTFjYjRiODM3NjhiMzcxOGI5YzdjMWNlODA3YjMzYg/default",سه
+https://live-azd1106.telewebion.ir/ek/tv3/live/playlist.m3u8?isp=NA&city=NA
+
+# چهار
+#EXTINF:-1 group-title="سراسری"  tvg-logo="https://static.telewebion.ir/channelsLogo/MTc1NzNhNjAxNjlhNDA4NzRhZjYzMzNhNjk2OWY2ZWIyY2JjNTEzM2ZjOTk2ZjViNjUwMTg3YjQ1OGJkMzZmOA/default",چهار
+https://live-azd1109.telewebion.ir/ek/tv4/live/playlist.m3u8?isp=NA&city=NA
+
+# خبر 2
+#EXTINF:-1 group-title="اخبار" tvg-logo="https://static.telewebion.ir/channelsLogo/0a85d80d-6380-4fe4-b23f-23a2615a411e/default",خبر 2
+https://live-azd1108.telewebion.ir/ek/irinn2/live/playlist.m3u8?isp=NA&city=NA
+
+# خبر
+#EXTINF:-1 group-title="اخبار" tvg-logo="https://static.telewebion.ir/channelsLogo/YjZjYTVlY2I2MGU2ZjNjOTEzZGRlYTFmODE5YTc2OGQ0M2YxMTMzNGQ5NTZiMTFmZDhiYzIzZjVkNWViZjg2Zg/default",خبر
+https://live-azd1110.telewebion.ir/ek/irinn/live/playlist.m3u8?isp=NA&city=NA
+
+# آموزش
+#EXTINF:-1 group-title="مستند و آموزشی"  tvg-logo="https://static.telewebion.ir/channelsLogo/80849bee-6fb3-4e82-8047-da2ead8b61bf/default",آموزش
+https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8
+
+# قرآن 
+#EXTINF:-1 group-title="مذهبی"  tvg-logo="https://static.telewebion.ir/channelsLogo/ZTIxODczOWE4OWQ4MzRmOWU2M2Q3N2ZiYmI4YzNjMTNkZmM3YmQ1NmQ2MGVjMjE5ZDljZmIyZWU5N2RkZWMwMw/default",قرآن 
+https://ncdn.telewebion.ir/quran/live/playlist.m3u8
+
+# سلامت
+#EXTINF:-1 group-title="سراسری"  tvg-logo="https://static.telewebion.ir/channelsLogo/b24edd34-d2ef-4c18-9f95-7978c719ead6/default",سلامت
+https://ncdn.telewebion.ir/salamat/live/playlist.m3u8
+
+# نسیم
+#EXTINF:-1 group-title="موسیقی و سرگرمی"  tvg-logo="https://static.telewebion.ir/channelsLogo/NWMwZWI1N2NiNTgzZjVhYjViNmMxNTYzZjQ0ODczZTMwZWEyZWQyMDJlN2RjMmIwNTUzYmE4NTFiZDljYzQwOQ/default",نسیم
+https://live-azd1104.telewebion.ir/ek/nasim/live/playlist.m3u8?isp=NA&city=NA
+
+# مستند 
+#EXTINF:-1 group-title="مستند و آموزشی"  tvg-logo="https://static.telewebion.ir/channelsLogo/NmI1OTM5YTljNWYxNjBhNTEyNDE4ZmYwY2FhODY1MzQwMWI4N2VmOTc5MmVhYTg5YmIwZDlmZDJhZmZjMTc2ZQ/default",مستند 
+https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8
+
+# امید
+#EXTINF:-1 group-title="سراسری"  tvg-logo="https://static.telewebion.ir/channelsLogo/NzRjZTk4ZmFjMGNlNzMzMjM2N2JjYWE1YTFmYmVkOTMzYTVmNzgzNzk1ZGZlMDJiMGM5NzU1YTM3NDkyZmY0Zg/default",امید
+https://ncdn.telewebion.ir/omid/live/playlist.m3u8
+
+# افق
+#EXTINF:-1 group-title="سراسری"  tvg-logo="https://static.telewebion.ir/channelsLogo/OTc3YjJkNzk0MmJjMjkxMTRmNjk2MmNhNTdiNGNkNjMxNjE2NWU1ZDI5MzlhMjI0MzZiYzljNDVkMjRkZTkxMA/default",افق
+https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8
+
+# نمایش 
+#EXTINF:-1 group-title="سراسری"  tvg-logo="https://static.telewebion.ir/channelsLogo/cf874981-6dbe-4a64-b6c1-41c715714b34/default",نمایش 
+https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8
+
+# تماشا 
+#EXTINF:-1 group-title="فیلم و سریال"  tvg-logo="https://static.telewebion.ir/channelsLogo/N2ZjYjI0ZWFmMDdhZTk0MTljZjg5NDI1MjVhYzFjNThiNWU4NDVlMjJlYTI4MWRkMjI1Mjc2YmJmN2FiMzVjYw/default",تماشا 
+https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8
+
+# آیفیلم
+#EXTINF:-1 group-title="فیلم و سریال"  tvg-logo="https://static.telewebion.ir/channelsLogo/NTgyNmRjMzlhMGY4MmUwNGNjZDJiMjM4OTEwNjMxNTRmMjA5Mjc1N2FiYWY2MGEzOGVkZTg1NWM0Yzc5YzU4Mw/default",آیفیلم
+https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8
+
+# ورزش
+#EXTINF:-1 group-title="ورزشی"  tvg-logo="https://static.telewebion.ir/channelsLogo/592f762d-695f-42bc-912f-ecc98546d6b5/default",ورزش
+https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8
+
+# پویا
+#EXTINF:-1 group-title="سراسری"  tvg-logo="https://static.telewebion.ir/channelsLogo/Y2U2NGUwOTYxMjczYzIwNjQwNDEzMzI0YTY0OWRlYjQ2NTU4NjYyYzg5MjIwOWZkZTUyOGE1ZmRiNjMwZjA4ZA/default",پویا
+https://ncdn.telewebion.ir/pooya/live/playlist.m3u8
+
+# سهند
+#EXTINF:-1 group-title="استانی"  tvg-logo="https://static.telewebion.ir/channelsLogo/NjQ0MTQyODE5ZTYzZmZjNTliNTBmY2I2NDk1MjczM2JlOTk1NTljYWExODY0ZjFiMWU0OTZiY2Y4OTc4MjQ4MQ/default",سهند
+https://live-azd1109.telewebion.ir/ek/sahand/live/playlist.m3u8?isp=NA&city=NA
+
+# ارومیه
+#EXTINF:-1 group-title="استانی"  tvg-logo="https://static.telewebion.ir/channelsLogo/b1a30927-c269-4c05-a02f-d6056d59eae7/default",ارومیه
+https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8
+
+# کردستان 
+#EXTINF:-1 group-title="استانی"  tvg-logo="https://static.telewebion.ir/channelsLogo/ZTFiYWUwYTkzZmQ3OWU3Y2VmMzgwYTBiMGRjZTE5ZmFkOTUwNmY0N2JkNWNlZDRkMDZiMmQzYzhkOTZmZjIwNw/default",کردستان 
+https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8
+
+# تهران
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/NzQyZGZmZmI2MTlkZmYxZTdkMzFjNmVlYzY3MzdmNTJkNzZmYTZkOGYxM2U5YjJmMjk2NGQyMDhmZWMyYjY2Yw/default",تهران
+https://ncdn.telewebion.ir/tehran/live/playlist.m3u8
+
+# آبادان
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/Y2ZmOWFkZDdhNmJjNzE1NjM3OTk3ZGQ1NGJlOTM0NWUzODUyZWUxZDdhYjg4YWM5ZDUwMzllMTJhNjkyOWRjNg/default",آبادان
+https://live-azd1103.telewebion.ir/ek/abadan/live/playlist.m3u8?isp=NA&city=NA
+
+# افلاک
+#EXTINF:-1 group-title="سراسری" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/f44138b1-62ac-4c87-80c9-d20516ae2007/default",افلاک
+https://ncdn.telewebion.ir/aflak/live/playlist.m3u8
+
+# آفتاب 
+#EXTINF:-1 group-title="سراسری" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/86b54cc3-4955-46c6-a0f5-9db1fe1160ae/default",آفتاب 
+https://ncdn.telewebion.ir/aftab/live/playlist.m3u8
+
+# باران
+#EXTINF:-1 group-title="سراسری" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/ZGM5ODhlYWY4NTE4YWRiMDg1OTk2Yzg4OWI1ODc1YWNmYzhhM2VkNThiYmM2ZjczM2U0Njk4OWU4N2Q4ZWQ3Zg/default",باران
+https://ncdn.telewebion.ir/baran/live/playlist.m3u8
+
+# فارس
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/177dcbe7-db46-45cb-956c-784bde0b4a2e/default",فارس
+https://ncdn.telewebion.ir/fars/live/playlist.m3u8
+
+# اصفهان 
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/YTM3Zjk1NjI2NDljM2Q0NjA3ZGY2OGJkMTFhNDU4MjRmOWFkZDc5MGMwYThjZTVjN2UxYWQ0MWEwOTFlNGNkOQ/default",اصفهان 
+https://ncdn.telewebion.ir/esfahan/live/playlist.m3u8
+
+# جام جم 1
+#EXTINF:-1 group-title="سراسری" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/Jjtvlogo1401.png",جام جم 1
+
+# کرمان
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/ODE1YWIxNjcxYTU1NWM2YmJkYmRkNzE5OGJiOTQ0YmEyNzhjMDBkMGU2N2MwOTlhMGFjYzZhYjc1MjRjM2E5OA/default",کرمان
+https://ncdn.telewebion.ir/kerman/live/playlist.m3u8
+
+# خوزستان
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/fa5cadf8-318c-48c3-b067-33bd67b1ef49/default",خوزستان
+https://ncdn.telewebion.ir/khoozestan/live/playlist.m3u8
+
+# مازندران 
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/ZWZlOGFhZWM3ZDI4MDVmZWVjZDhkNWJjMjliZDYwOGZiMDkyYTA2NzIzNTQ5NDBiYmU2NThiYzA4MDEwMWJlMQ/default",مازندران 
+https://live-bsht1210.telewebion.ir/ek/tabarestan/live/playlist.m3u8?isp=NA&city=NA
+
+# قزوین
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/NzFjZGViYWEzZjFkYjVkZTc2MDE0NzBjZDA5N2E5YjZmNDFmNmI0YzA1YzgxMjQ0Y2U5MDQ1MmE5ODdiNzAwMw/default",قزوین
+https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8
+
+# یزد
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/MmVhYzA4YWU1NTkxMmIzNTE1MWY2MmM4YTE5OWQyMzRjZDViM2JhMWQ2MGU1NTIxMzNjMzYzNjYzYjMyYjMxOQ/default",یزد
+https://ncdn.telewebion.ir/taban/live/playlist.m3u8
+
+
+# البرز
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/f38a5e88-f85d-4b1e-a102-74b0889cae33/default",البرز
+https://ncdn.telewebion.ir/alborz/live/playlist.m3u8?checkedby:iptvcat.com
+
+# سمنان 
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/OTM3YWVhYmU4NDgzOWRlMWY1ZTI0ODYyNzgyOWJiZGFkOWU5NzBjMjQ2NDY2ZWQ0MmFjZGQ2MjRkOGNiMWEzOQ/default",سمنان 
+https://ncdn.telewebion.ir/semnan/live/playlist.m3u8?checkedby:iptvcat.com
+
+# جهانبین
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/ODY4NmQ1MzFkYmE0NDdlYzY1YmQ4NTlhOWZkNjIxMDg4ZTc1OGJjMzZkYWM1Mjk1OGYwZWU2YjY5OWRhZmY5Nw/default", جهانبین
+https://ncdn.telewebion.ir/jahanbin/live/playlist.m3u8?checkedby:iptvcat.com
+
+# اترک
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/c059616c-053f-4044-baf1-4444c7101161/default",اترک
+https://ncdn.telewebion.ir/atrak/live/playlist.m3u8?checkedby:iptvcat.com
+
+# بوشهر
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/Y2NmODlmYjdiOWM0MTVmMGU0ZjM5NGEwOGIxMDliZjg0MjhmMTU3MDNlNzViZDJjNDMzNWQ2OTkzNzc0N2MxZA/default",بوشهر
+https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8
+
+# دنا
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/ODZhMTE0Y2FmNzk4MzIxMTVhY2UxNjI0ZGY5MmI3Y2NhMzY3ZDE3ZDA4MjgzYmZhZTU2ODhjYmUyOGQ2ZTUzNw/default",دنا
+https://ncdn.telewebion.ir/dena/live/playlist.m3u8?checkedby:iptvcat.com
+
+# اشراق
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/Yjc3NjRhMGJiZWJiNTk1ZDM5MDU3ODZlMTcyNmQ1YjMxMDkyNWVhYzYyNzQ4NDQ5MzM2OTFjZTEzMWU4NmMzNQ/default",اشراق
+https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8?checkedby:iptvcat.com
+
+# همدان
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/NTlmNTJkOGUyOTMwZjAxNmJhODAwMjdmYTkxNzM4NTIyZjg2ZWI4YTc4MTUzOThkMGEzNTI5N2ZkZjM0YTY3Ng/default",همدان
+https://ncdn.telewebion.ir/sina/live/playlist.m3u8?checkedby:iptvcat.com
+
+# هامون
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/ZTY4OThmNTUxNmNhZmNlOThjMzk0MzYyZDBlMWVkNTg1MGJkZGRiMTdmYzNlNDY0ZGM1ZTc5NTU4OGE1NDc3MQ/default",هامون
+https://ncdn.telewebion.ir/hamoon/live/playlist.m3u8?checkedby:iptvcat.com
+
+# ایلام
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/ZjZmYWFkMDdlY2Q1Nzg1OGI5YTEzNjk2NDBjODc4Njk1YzNiY2U5ODRmODRkNDA1Mzk4M2IwNzY3MjIwMzQ2MQ/default",ایلام
+https://ncdn.telewebion.ir/ilam/live/playlist.m3u8?checkedby:iptvcat.com
+
+# جام جم ۳
+#EXTINF:-1 group-title="سراسری" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/Jjtvlogo1401.png",جام جم ۳
+
+# خلیج فارس
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/OWNlMTMxMzA4YTA2Y2NjZDhiMGVhNmQwYzE2YTc2OGI2ZTQ3MTRlYmU5ZjFhOWMzNzU4YmNkYTlkOWI1NmQ3Yg/default",خلیج فارس
+https://ncdn.telewebion.ir/khalijefars/live/playlist.m3u8?checkedby:iptvcat.com
+
+# خاوران
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/NWE2YjUwNDhlMTYwM2U4MjdjNjRhY2E0Yjg0NGYzMGYwMzBjN2E5OTNjNWViMjRhNWFlMWI0OTYwOWVmZGVhMA/default",خاوران
+https://ncdn.telewebion.ir/khavaran/live/playlist.m3u8?checkedby:iptvcat.com
+
+# خراسان رضوی 
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/YzExZDIzZDJmOTQyMDMzYTdmMThiY2U2YTk5ZTA1NjBkOTc4ZjNiMGVhNDQ4YjI0YTkxOTE4NmQyYzQ1NjRlYw/default",خراسان رضوی 
+https://ncdn.telewebion.ir/khorasanrazavi/live/playlist.m3u8?checkedby:iptvcat.com
+
+# کیش
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/NWI5MDUzZTJhOTZlOThmOTgzZDQyMmNiYzVlYjhiZGUyOWY3OTg2NDM5YjUwOWVmMDU3OGEwYjVjZDQ0NjU2NQ/default",کیش
+https://ncdn.telewebion.ir/kish/live/playlist.m3u8?checkedby:iptvcat.com
+
+# مهاباد
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/YmQyYmI3ZGY1YWQ4YjViODgyZGM5ZTQyOTI4NmM2MzBmNWMzMjM1MzQ2ZWYwMDg4NjQ1M2JiNTFiNjA3YjM2Zg/default",مهاباد
+https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8?checkedby:iptvcat.com
+
+# نور
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/OTQzMjA1YTA1OTVjYmIxZjExYjZjYjk3ZjgzOWE1YmYwOTM3YzY1YzIyMmM3NzZmYWQwNjBmZDhkMjU0NDkwNw/default",نور
+https://ncdn.telewebion.ir/noor/live/playlist.m3u8
+
+# سبلان
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/Njg3ZWFiNjYzNzc4ZWE3MmVhZjUyMDFmNzFkZGY5NGNiNGUyN2UyZjgwY2I3ZGUxZWMxM2M4ZjYzYWEwODgzZQ/default",سبلان
+https://ncdn.telewebion.ir/sabalan/live/playlist.m3u8?checkedby:iptvcat.com
+
+# سبز
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/MDFiMjQwMTlkMGM3OGNkZWM2ZmFmODM4MGI1YWYyZWM5N2UxOTkxYjUxMjRlMWYyNzVkNTQyOGVkZWFlMTZkMw/default",سبز
+https://ncdn.telewebion.ir/sabz/live/playlist.m3u8?checkedby:iptvcat.com
+
+# زاگرس
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/ZDcwNjM3MjMwODE0MzdlNDQ5YTEzNTZjMGE5MzMwNjBkOTcwOTRmNDE3YmZmMmQxNGM2MDI5MjI2MWFlZWM5MA/default",زاگرس
+https://ncdn.telewebion.ir/zagros/live/playlist.m3u8?checkedby:iptvcat.com
+
+# الکوثر
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/NGViODhkMWM0MzFiMzI4MDE0YWJmMDI3NDYzMmY0ZWRhMzJhMmEzODJmMjhlMjYwNjc2MjM3ZDkxNjlhNTg3Zg/default",الکوثر
+https://ncdn.telewebion.ir/kawthar/live/playlist.m3u8?checkedby:iptvcat.com
+
+# مثبت یک
+#EXTINF:-1 group-title="سراسری" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/1a4aba4f-bb6e-410c-b3e9-79dcf0136938/default",مثبت یک
+https://ncdn.telewebion.ir/tv1plus/live/playlist.m3u8
+
+# فلسطین 
+#EXTINF:-1 group-title="سایر" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/c60682d2-7f57-43d1-934d-268da20d1846/default",فلسطین 
+https://ncdn.telewebion.ir/palestine/live/playlist.m3u8
+
+# تکیه مداحی
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/d602596d-7b8d-48ef-8f51-9344b4ac0eb6/default",تکیه مداحی
+https://ncdn.telewebion.ir/tekyemadahi/live/playlist.m3u8
+
+# ولایت
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/ae05de5b-9fe4-4012-900a-4d0763d6fafc/default",ولایت
+https://ncdn.telewebion.ir/velayat/live/playlist.m3u8
+
+# گلخانه
+#EXTINF:-1 group-title="سایر" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/686599d8-c1ee-4557-aa72-b1293a21906d/default",گلخانه
+https://ncdn.telewebion.ir/golkhane/live/playlist.m3u8
+
+# رویا
+#EXTINF:-1 group-title="موسیقی و سرگرمی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/0e3d7425-1a1b-47c4-b020-2e09a5fc2598/default",رویا
+https://ncdn.telewebion.ir/iribu/live/playlist.m3u8
+
+# حبیب
+#EXTINF:-1 group-title="سایر" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/MjZkMmQxOTAwOWU1MWVmZGMwZDlmMmE5MDk3NWM0ZTI5YTIzNjdhNzhlM2VjMzZjZDU0ZGY1NzBmY2QwM2JlNA/default",حبیب
+https://ncdn.telewebion.ir/habib/live/playlist.m3u8
+
+# تلوبیون ورزشی 1
+#EXTINF:-1 group-title="ورزشی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/7bc81b96-3a06-4d5a-9349-a3ed837e3f0f/default",تلوبیون ورزشی 1
+https://ncdn.telewebion.ir/sport1/live/playlist.m3u8
+
+# تلوبیون ورزشی 2
+#EXTINF:-1 group-title="ورزشی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/7bc81b96-3a06-4d5a-9349-a3ed837e3f0f/default",تلوبیون ورزشی 2
+https://ncdn.telewebion.ir/sport2/live/playlist.m3u8
+
+# تلوبیون ورزشی 3
+#EXTINF:-1 group-title="ورزشی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/7bc81b96-3a06-4d5a-9349-a3ed837e3f0f/default",تلوبیون ورزشی 3
+https://ncdn.telewebion.ir/sport3/live/playlist.m3u8
+
+# کارون
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/448a8dca-ab58-4533-8d71-ad74b8812c79/default",کارون
+https://ncdn.telewebion.ir/karoon/live/playlist.m3u8
+
+#انرژی
+#EXTINF:-1 group-title="موسیقی و سرگرمی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/9c150d8a-c4ab-4f72-9fb6-4e3fb65fc5ee/default",انرژی
+https://ncdn.telewebion.ir/baenergy/live/playlist.m3u8
+
+#نصف جهان
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/b7e08873-2f50-4d6b-86cf-e4be4177852c/default",نصف جهان
+https://live-azd1113.telewebion.ir/ek/nesfejahan/live/playlist.m3u8?isp=NA&city=NA
+
+#تفتان
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/0b0d74db-1523-400c-8b87-91c754a1ab34/default",تفتان
+https://ncdn.telewebion.ir/taftan/live/playlist.m3u8
+
+# لبیک
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="https://static.telewebion.ir/channelsLogo/d02cfee1-9792-4112-bdfd-776e8e7c3ca6/default",لبیک
+https://ncdn.telewebion.ir/labbayk/live/playlist.m3u8
+
+# کتاب
+#EXTINF:-1 group-title="مستند و آموزشی" tvg-id="" tvg-logo="https://static.telewebion.com/channelsLogo/cd0ff86a-5976-402b-b953-96ede1f79caa/default",کتاب
+https://ncdn.telewebion.ir/ketabnama/live/playlist.m3u8
+
+#ایرانمان
+#EXTINF:-1 group-title="سایر" tvg-id="" tvg-logo="",ایرانمان
+https://ncdn.telewebion.ir/iraneman/live/playlist.m3u8
+
+# آرا
+#EXTINF:-1 group-title="موسیقی و سرگرمی" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Shirran.png/100px-Shirran.png",آرا
+https://ncdn.telewebion.ir/ara/live/playlist.m3u8?checkedby:iptvcat.com
+
+# نما
+#EXTINF:-1 group-title="سراسری" tvg-id="" tvg-logo="https://t1-cdn.sepehrtv.ir/img/channel/nama-min.png",نما
+https://ncdn.telewebion.ir/nama/live/playlist.m3u8
+
+# تکیه سخنرانی
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="https://static.telewebion.com/channelsLogo/9a33a2de-40df-479c-9d29-c4a55122faab/default",تکیه سخنرانی
+https://ncdn.telewebion.ir/tekyesokhanrani/live/playlist.m3u8
+
+# فیلم
+#EXTINF:-1 group-title="فیلم و سریال" tvg-id="" tvg-logo="https://www.fam.ir/_next/image?url=https%3A%2F%2Fimg.fam.ir%2Fuploads%2Fchannel%2Fasli-film.png&w=96&q=30",فیلم
+
+# آپارات موزیک
+#EXTINF:-1 group-title="موسیقی و سرگرمی" tvg-id="" tvg-logo="https://static.cdn.asset.aparat.com/profile-photo/18527715-733482-m.jpg",آپارات موزیک
+
+# نما قرآن
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="https://static.telewebion.com/channelsLogo/32904008-39bd-48a6-b4c7-2ea26f4a4eb8/default",نما قرآن
+https://ncdn.telewebion.ir/namaquran/live/playlist.m3u8
+
+# نوا
+#EXTINF:-1 group-title="موسیقی و سرگرمی" tvg-id="" tvg-logo="https://t1-cdn.sepehrtv.ir/img/channel/shabake%20nava%20130%20130.png",نوا
+https://cdn-azd2047.telewebion.ir/ek/nava/live/playlist.m3u8?isp=mtn&city=tehran
+
+# جام
+#EXTINF:-1 group-title="سراسری" tvg-id="" tvg-logo="https://t2-cdn.sepehrtv.ir/img/channel/jam-min.png",جام
+https://ncdn.telewebion.ir/jam/live/playlist.m3u8
+
+# سربداران 
+#EXTINF:-1 group-title="استانی" tvg-id="" tvg-logo="https://static.telewebion.com/channelsLogo/ad6e035d-4215-4d88-a25e-da6ff8e0526f/default",سربداران 
+https://ncdn.telewebion.ir/sarbedaran/live/playlist.m3u8
+
+
+# سپهر
+#EXTINF:-1 group-title="سراسری" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Sepehrtv.png/258px-Sepehrtv.png",سپهر
+https://ncdn.telewebion.ir/sepehr/live/playlist.m3u8
+
+
+#EXTINF:-1 group-title="سایر" tvg-id="",
+
+#EXTINF:-1 group-title="سایر" tvg-id="",
+
+# اسراء
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="https://tv.esra.ir/documents/38972/53654/logo-12.png/13fbe575-c6ba-d930-cc69-570b203db303?t=1635338665899",اسراء
+https://edge41.454917.ir.cdn.ir/hls2/esratv_mid.m3u8
+
+# دانشجو
+#EXTINF:-1 group-title="مستند و آموزشی" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/SNN_Logo.svg/440px-SNN_Logo.svg.png",دانشجو
+https://live2.snn.ir/hls/snn3.m3u8
+
+# ایران پرس
+#EXTINF:-1 group-title="اخبار" tvg-id="" tvg-logo="https://farsi.iranpress.com/img/watermark.png", ایران پرس
+
+# صحن گوهرشاد
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default", صحن گوهرشاد
+https://stream01.nasimrezvan.com/hls/RpnpimQkhQvuAXZrPBbvEJwL/index.m3u8
+
+# صحن انقلاب اسلامی 
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default", صحن انقلاب اسلامی 
+https://stream01.nasimrezvan.com/hls/QkEtXUwaqTiUWfLjGKrscUdR/index.m3u8
+
+# صحن آزادی
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="https://static.telewebion.com/channelsLogo/85f466a7-7d17-4ce8-bee6-13da4ff5deb1/default", صحن آزادی
+https://stream01.nasimrezvan.com/hls/zDdVwKZDzHmpSuyCyAhoWpfs/index.m3u8
+
+# رضوی
+#EXTINF:-1 group-title="مذهبی" tvg-id="" tvg-logo="http://5.121.1.11:3000/CPS/images/universal/film/logo/202305/20230515/20230515054545193hba_op.png",رضوی
+https://ncdn.telewebion.ir/razavi/live/playlist.m3u8
+
+# لنز اسپورت
+#EXTINF:-1 group-title="ورزشی" tvg-id="" tvg-logo="http://5.121.1.11:3003/CPS/images/universal/film/logo/202404/20240429/29/20240429121759293vxf_op.png",لنز اسپورت
+http://92.42.50.5/wh7f454c46tw3285032904_-350448225/PLTV/88888888/224/3221227061/3.m3u8?tenantId=9805
+
+# لنز فيلم 
+#EXTINF:-1 group-title="فیلم و سریال" tvg-id="" tvg-logo="http://5.121.1.11:3008/CPS/images/universal/film/logo/202405/20240518/20/20240518093519297fts_op.png",لنز فيلم 
+http://92.42.50.93/wh7f454c46tw3714899987_-2143406755/PLTV/88888888/224/3221227021/3.m3u8?tenantId=9802
+
+# لنز انیمیشن 
+#EXTINF:-1 group-title="فیلم و سریال" tvg-id="" tvg-logo="http://5.121.1.11:3008/CPS/images/universal/film/logo/202405/20240518/29/20240518094420254nn0_op.png",لنز انیمیشن 
+https://lenz.splus.ir/PLTV/88888888/224/3221227043/index.m3u8
+
+# العالم
+#EXTINF:-1 group-title="اخبار" tvg-id="" tvg-logo="https://s2-cdn.sepehrtv.ir/img/channel/logo/alalam-02.png",العالم
+https://lenz.splus.ir/PLTV/88888888/224/3221226157/index.m3u8
+
+# آیفیلم ۲
+#EXTINF:-1 group-title="فیلم و سریال"  tvg-logo="https://t3-cdn.eirib.ir/img/channel/event/channel_logo/Ifilm_Dari.png",آیفیلم ۲
+https://live.presstv.ir/hls/ifilm2.m3u8
+
+# فراتر
+#EXTINF:-1 group-title="اخبار"  tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/640px-IRIB_FARATAR_UHD.png",فراتر
+https://ncdn.telewebion.ir/faratar/live/playlist.m3u8
+
+# پرس تی وی
+#EXTINF:-1 group-title="اخبار" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Press_TV_logo.svg/440px-Press_TV_logo.svg.png",پرس تی وی
+https://ncdn.telewebion.ir/presstv/live/playlist.m3u8?checkedby:iptvcat.com 
+
+# مثبت پویا
+#EXTINF:-1 group-title="سراسری" tvg-id="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/%D9%84%D9%88%DA%AF%D9%88%DB%8C_%D8%B4%D8%A8%DA%A9%D9%87_%D9%85%D8%AB%D8%A8%D8%AA_%D9%BE%D9%88%DB%8C%D8%A7.png/616px-%D9%84%D9%88%DA%AF%D9%88%DB%8C_%D8%B4%D8%A8%DA%A9%D9%87_%D9%85%D8%AB%D8%A8%D8%AA_%D9%BE%D9%88%DB%8C%D8%A7.png",مثبت پویا
+https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8
